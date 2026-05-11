@@ -1,0 +1,301 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\practical-12\\practical-12\\controllers\\task_3controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\controllers\\task_3controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\practical-12\\practical-12\\views\\task_3\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\views\\task_3\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\practical-12\\practical-12\\views\\task_3\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\views\\task_3\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\practical-12\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\practical-12\\controllers\\task_1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\controllers\\task_1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\practical-12\\controllers\\task_2controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\controllers\\task_2controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\practical-12\\practical-12\\models\\designationv3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\models\\designationv3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\practical-12\\practical-12\\models\\employeev3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\models\\employeev3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\practical-12\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\practical-12\\models\\viewmodel\\designationcount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\models\\viewmodel\\designationcount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\practical-12\\models\\designation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\models\\designation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\practical-12\\models\\employee_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\models\\employee_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\practical-12\\views\\task_2\\dob_lt_2000.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\views\\task_2\\dob_lt_2000.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\practical-12\\views\\task_2\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\views\\task_2\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\practical-12\\views\\task_1\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\views\\task_1\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\practical-12\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\practical-12\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C87532-C825-4AC2-B7CB-FBFDFA247CF1}|Practical-12\\Practical-12.csproj|solutionrelative:practical-12\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "create.cshtml",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Views\\Task_3\\create.cshtml",
+              "RelativeDocumentMoniker": "Practical-12\\Views\\Task_3\\create.cshtml",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Views\\Task_3\\create.cshtml",
+              "RelativeToolTip": "Practical-12\\Views\\Task_3\\create.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-11T06:03:26.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Views\\Task_3\\index.cshtml",
+              "RelativeDocumentMoniker": "Practical-12\\Views\\Task_3\\index.cshtml",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Views\\Task_3\\index.cshtml",
+              "RelativeToolTip": "Practical-12\\Views\\Task_3\\index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-11T06:02:34.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DesignationV3.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Models\\DesignationV3.cs",
+              "RelativeDocumentMoniker": "Practical-12\\Models\\DesignationV3.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Models\\DesignationV3.cs",
+              "RelativeToolTip": "Practical-12\\Models\\DesignationV3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T05:53:15.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeV3.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Models\\EmployeeV3.cs",
+              "RelativeDocumentMoniker": "Practical-12\\Models\\EmployeeV3.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Models\\EmployeeV3.cs",
+              "RelativeToolTip": "Practical-12\\Models\\EmployeeV3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T05:52:36.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Task_3Controller.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Controllers\\Task_3Controller.cs",
+              "RelativeDocumentMoniker": "Practical-12\\Controllers\\Task_3Controller.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Controllers\\Task_3Controller.cs",
+              "RelativeToolTip": "Practical-12\\Controllers\\Task_3Controller.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAowHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T03:51:33.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DesignationCount.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Models\\ViewModel\\DesignationCount.cs",
+              "RelativeDocumentMoniker": "Practical-12\\Models\\ViewModel\\DesignationCount.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Models\\ViewModel\\DesignationCount.cs",
+              "RelativeToolTip": "Practical-12\\Models\\ViewModel\\DesignationCount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T03:48:09.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Designation.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Models\\Designation.cs",
+              "RelativeDocumentMoniker": "Practical-12\\Models\\Designation.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Models\\Designation.cs",
+              "RelativeToolTip": "Practical-12\\Models\\Designation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T03:47:36.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Employee_V2.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Models\\Employee_V2.cs",
+              "RelativeDocumentMoniker": "Practical-12\\Models\\Employee_V2.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Models\\Employee_V2.cs",
+              "RelativeToolTip": "Practical-12\\Models\\Employee_V2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T03:41:46.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DOB_lt_2000.cshtml",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Views\\Task_2\\DOB_lt_2000.cshtml",
+              "RelativeDocumentMoniker": "Practical-12\\Views\\Task_2\\DOB_lt_2000.cshtml",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Views\\Task_2\\DOB_lt_2000.cshtml",
+              "RelativeToolTip": "Practical-12\\Views\\Task_2\\DOB_lt_2000.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T11:27:34.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Views\\Task_2\\Index.cshtml",
+              "RelativeDocumentMoniker": "Practical-12\\Views\\Task_2\\Index.cshtml",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Views\\Task_2\\Index.cshtml",
+              "RelativeToolTip": "Practical-12\\Views\\Task_2\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAEgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T11:03:10.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Task_2Controller.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Controllers\\Task_2Controller.cs",
+              "RelativeDocumentMoniker": "Practical-12\\Controllers\\Task_2Controller.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Controllers\\Task_2Controller.cs",
+              "RelativeToolTip": "Practical-12\\Controllers\\Task_2Controller.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAwHkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T10:52:20.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Practical-12\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Practical-12\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T10:27:08.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Practical-12\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Practical-12\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T10:26:56.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Web.config",
+              "RelativeDocumentMoniker": "Practical-12\\Web.config",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Web.config",
+              "RelativeToolTip": "Practical-12\\Web.config",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-27T09:37:18.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Views\\Task_1\\Index.cshtml",
+              "RelativeDocumentMoniker": "Practical-12\\Views\\Task_1\\Index.cshtml",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Views\\Task_1\\Index.cshtml",
+              "RelativeToolTip": "Practical-12\\Views\\Task_1\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T09:23:22.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Practical-12\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Models\\Employee.cs",
+              "RelativeToolTip": "Practical-12\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T09:22:10.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Task_1Controller.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Controllers\\Task_1Controller.cs",
+              "RelativeDocumentMoniker": "Practical-12\\Controllers\\Task_1Controller.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\Practical-12\\Practical-12\\Controllers\\Task_1Controller.cs",
+              "RelativeToolTip": "Practical-12\\Controllers\\Task_1Controller.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwDMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T09:12:21.094Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

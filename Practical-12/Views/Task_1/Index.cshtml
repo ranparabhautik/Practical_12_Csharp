@@ -1,0 +1,79 @@
+﻿@model IEnumerable<Practical_12.Models.Employee>
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Index</h2>
+
+@*<p>
+    @Html.ActionLink("Create New", "Create")
+</p>*@
+
+
+<nav>
+    <ul>
+        <button class="btn ">@Html.ActionLink("Insert Single","Insert","Task_1")</button>
+        <button class="btn ">@Html.ActionLink("Insert More","Insert_More","Task_1")</button>
+        <button class="btn ">@Html.ActionLink("Update First Name","Update_FNAME","Task_1")</button>
+        <button class="btn ">@Html.ActionLink("Change Middle Name to I","Change_M_NameTo_I","Task_1")</button>
+        <button class="btn ">@Html.ActionLink("Delete Id < 2", "Del_lt_2","Task_1")</button>
+        <button class="btn ">@Html.ActionLink("Delete all","Delete_All","Task_1")</button>
+    </ul>
+</nav>
+
+
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.Id)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.FirstName)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.MiddleName)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.LastName)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.DOB)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.MobileNumber)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Address)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.Id)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.FirstName)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.MiddleName)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.LastName)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.DOB)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.MobileNumber)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Address)
+        </td>
+
+    </tr>
+}
+
+</table>

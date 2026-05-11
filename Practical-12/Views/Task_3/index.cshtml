@@ -1,0 +1,38 @@
+﻿@model IEnumerable<Practical_12.Models.EmployeeV3>
+
+@{
+    ViewBag.Title = "Employees";
+}
+
+<h2>Employee List</h2>
+
+<p>
+    @Html.ActionLink("Create New Employee","Create",null,new { @class = "btn btn-primary" })
+</p>
+
+<table class="table table-bordered table-striped">
+    <tr>
+        <th>First Name</th>
+        <th>Middle Name</th>
+        <th>Last Name</th>
+        <th>Designation</th>
+        <th>DOB</th>
+        <th>Mobile</th>
+        <th>Address</th>
+        <th>Salary</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.FirstName</td>
+            <td>@item.MiddleName</td>
+            <td>@item.LastName</td>
+            <td>@item.DesignationName</td>
+            <td>@item.DOB.ToShortDateString()</td>
+            <td>@item.MobileNumber</td>
+            <td>@item.Address</td>
+            <td>@item.Salary</td>
+        </tr>
+    }
+</table>
